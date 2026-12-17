@@ -1,0 +1,6 @@
+{
+  "commits": [
+    { "title": "Brainstorm: hỏi đáp về tìm kiếm và lọc", "date": "2026-12-16T09:30:00+07:00", "files": { "LOG.md": "LOG-brainstorm.md" } }
+  ],
+  "uncommitted": { "docs/specs/task-search-filter.md": "agent-spec.md" }
+}
